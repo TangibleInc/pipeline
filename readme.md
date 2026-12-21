@@ -17,9 +17,7 @@ The goal is to seamlessly upgrade from the previous [Bitbucket Pipeline v2](http
   - [x] `Releases` folder on GitHub
   - [x] `Downloads` folder on BitBucket
 
-- [x] Copy zip file to update server
-  - [x] On version release, publish to update server
-  - [x] On every commit, publish preview release with optional branch suffix
+- Publishing to [tangible.one](https://tangible.one) is not part of this pipeline. Each plugin's `release.yml` runs its own `.github/scripts/tangible-release.sh` on version tags, which pushes the zip with a signed request to `/api/v1/release/{asset}/get-url`.
 
 - [x] Create change log from Git commit messages
 - [x] Deploy metadata to an event API
